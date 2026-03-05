@@ -1,0 +1,11 @@
+com/demo/productos/MvcProductosApplication.class
+com/demo/productos/model/Producto.class
+com/demo/productos/controller/MarcaController.class
+com/demo/productos/repository/MarcaRepository.class
+com/demo/productos/service/MarcaService.class
+com/demo/productos/model/Marca.class
+com/demo/productos/service/ProductoService.class
+com/demo/productos/service/MarcaServiceImpl.class
+com/demo/productos/repository/ProductoRepository.class
+com/demo/productos/service/ProductoServiceImpl.class
+com/demo/productos/controller/ProductoController.class
